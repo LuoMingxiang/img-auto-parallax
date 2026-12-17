@@ -61,6 +61,8 @@ const DEMO = {
 const PLAYGROUND_DEFAULTS: Readonly<Settings> = {
   ...LIBRARY_DEFAULTS,
   ...DEMO,
+  // Start with precompiled maps so the ONNX model and wasm runtime only load when requested.
+  precompiled: true,
   // Make the depth map again on every change, so the timing shown is fresh.
   reuseDepth: false,
 }
@@ -73,9 +75,7 @@ export function usesTouchInput(): boolean {
 }
 
 export function resetSettings(): void {
-  Object.assign(settings, PLAYGROUND_DEFAULTS, {
-    precompiled: usesTouchInput(),
-  })
+  Object.assign(settings, PLAYGROUND_DEFAULTS)
 }
 
 /** Every other image on the page: the demo look. Spread and override per instance. */

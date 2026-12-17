@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { ImgAutoParallaxElement, ParallaxActiveRenderer, ParallaxRendererOption, ParallaxState } from 'img-auto-parallax'
+import type { DepthModelPreset, ImgAutoParallaxElement, ParallaxActiveRenderer, ParallaxRendererOption, ParallaxState } from 'img-auto-parallax'
 import type { Code } from '../code'
 import { Carousel, CarouselContent, CarouselIndicator, CarouselIndicatorGroup, CarouselItem, CarouselViewport } from '@ui-sdk/vue/carousel'
 import { FileInput, FileInputDropzone, FileInputTrigger } from '@ui-sdk/vue/file-input'
@@ -66,8 +66,6 @@ const activeRenderer = ref<ParallaxActiveRenderer>('static')
 const touchInput = ref(false)
 onMounted(() => {
   touchInput.value = usesTouchInput()
-  if (touchInput.value)
-    settings.precompiled = true
 })
 
 const downloadPercent = computed(() => {
@@ -186,6 +184,27 @@ const rendererModel = computed<ParallaxRendererOption>({
   },
 })
 
+/** Picking a model or resolution switches to live inference on demand. */
+const modelSelection = computed<DepthModelPreset>({
+  get: () => settings.model,
+  set(value) {
+    settings.model = value
+    settings.precompiled = false
+    if (settings.renderer === 'webgl')
+      settings.renderer = 'auto'
+  },
+})
+
+const resolutionSelection = computed<number>({
+  get: () => settings.resolution,
+  set(value) {
+    settings.resolution = value
+    settings.precompiled = false
+    if (settings.renderer === 'webgl')
+      settings.renderer = 'auto'
+  },
+})
+
 const rendererOptions = [
   { value: 'auto' as const, label: 'auto', description: 'Uses WebGPU when available, falling back to WebGL for precompiled depth maps.' },
   { value: 'webgpu' as const, label: 'webgpu', description: 'WebGPU only; stays static if WebGPU is unavailable.' },
@@ -194,7 +213,7 @@ const rendererOptions = [
 ]
 
 /** Shown on the model and resolution hints while the precompiled map stands in for them. */
-const PRECOMPILED_NOTE = ' Ignored while using the precompiled map, which was generated with depth-anything at 518 px.'
+const PRECOMPILED_NOTE = ' Currently using the precompiled map (depth-anything at 518 px); pick an option to run live inference.'
 /** Shown on WebGPU-only controls while WebGL is rendering. */
 const WEBGL_NOTE = ' Requires WebGPU.'
 const usingWebGL = computed(() => activeRenderer.value === 'webgl')
@@ -400,6 +419,7 @@ function columnBorders(index: number): string[] {
                 :alt="image.alt"
                 :width="image.size?.[0]"
                 :height="image.size?.[1]"
+                loading="lazy"
                 class="bg-transparent h-[clamp(280px,42vw,440px)] w-full block object-contain"
               />
               <img
@@ -460,7 +480,7 @@ function columnBorders(index: number): string[] {
             :aria-label="`Use ${image.name}`"
             :title="image.name"
           >
-            <img :src="image.src" alt="" class="h-full w-full object-cover">
+            <img :src="image.src" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover">
           </CarouselIndicator>
         </CarouselIndicatorGroup>
       </div>
@@ -490,8 +510,8 @@ function columnBorders(index: number): string[] {
           <SwitchControl v-model="precompiledSwitch" label="use precompiled depth map" :description="precompiledAvailable ? DESCRIPTIONS.precompiled : 'Uploads have no precompiled depth map, so the model runs in your browser.'" :disabled="!precompiledAvailable" />
           <SwitchControl v-model="settings.reuseDepth" label="reuse cached depth map" :description="DESCRIPTIONS.reuseDepth" />
           <div class="gap-4 grid transition-opacity" :class="usingPrecompiled ? 'opacity-40' : ''">
-            <ChoiceControl v-model="settings.model" label="model" :description="DESCRIPTIONS.model + (usingPrecompiled ? PRECOMPILED_NOTE : '')" :options="modelOptions" />
-            <ChoiceControl v-model="settings.resolution" label="resolution" :description="DESCRIPTIONS.resolution + (usingPrecompiled ? PRECOMPILED_NOTE : '')" :options="resolutionOptions" />
+            <ChoiceControl v-model="modelSelection" label="model" :description="DESCRIPTIONS.model + (usingPrecompiled ? PRECOMPILED_NOTE : '')" :options="modelOptions" />
+            <ChoiceControl v-model="resolutionSelection" label="resolution" :description="DESCRIPTIONS.resolution + (usingPrecompiled ? PRECOMPILED_NOTE : '')" :options="resolutionOptions" />
           </div>
           <SwitchControl v-model="settings.depthView" label="show depth map" :description="DESCRIPTIONS.depthView" />
         </template>

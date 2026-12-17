@@ -2,7 +2,7 @@
 
 An `<img>` drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
 
-[![img-auto-parallax: a plain image beside the same photo with depth and parallax](https://img-auto-parallax.vercel.app/og.gif)](https://img-auto-parallax.vercel.app)
+[![img-auto-parallax: a plain image beside the same photo with depth and parallax](./docs/promo/og.gif)](https://img-auto-parallax.vercel.app)
 
 **[🌈 Playground & Documentation →](https://img-auto-parallax.vercel.app)**
 

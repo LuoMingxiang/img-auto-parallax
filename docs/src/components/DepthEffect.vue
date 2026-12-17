@@ -51,6 +51,7 @@ const snippet = computed(() => code('lock-screen', { cutoff: cutoff.value, time:
             :src="photo.src"
             :src-depth="depthFor(photo.src)"
             :alt="photo.alt"
+            loading="lazy"
             class="layer"
           />
           <time class="clock" aria-hidden="true">{{ time }}</time>
@@ -62,6 +63,7 @@ const snippet = computed(() => code('lock-screen', { cutoff: cutoff.value, time:
             :src-depth="depthFor(photo.src)"
             alt=""
             aria-hidden="true"
+            loading="lazy"
             class="layer"
           />
 
