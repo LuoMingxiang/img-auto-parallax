@@ -258,7 +258,7 @@ const focusBlurOnOptions = [
 ]
 const idleOptions = [
   { value: 'none' as const, label: 'none', description: 'Stays centered when there is no input.' },
-  { value: 'sway' as const, label: 'sway', description: 'Drifts gently when there is no input.' },
+  { value: 'sway' as const, label: 'sway', description: 'Starts gentle drift, including when reduced motion is enabled.' },
 ]
 const RESOLUTION_NOTES: Record<number, string> = {
   182: 'Fastest, with the softest depth edges.',

@@ -17,14 +17,14 @@ const cutoff = ref(0.55)
 
 // Both layers have the same box and input, so the pointer anywhere on the page (and tilt on phones) moves them together,
 // each at its own depth. No focus blur: the plates should stay sharp, like a lock screen.
-const layerProps = computed(() => ({
+const layerProps = {
   ...pageProps,
   'trigger': 'hover gyro',
   // Kebab-case, so the prerendered page has the attribute too.
   'trigger-hover-target': 'document',
   'strength': 0.05,
   'focus-blur': 0,
-} as const))
+} as const
 
 // ---- a live clock -----------------------------------------------------------------
 

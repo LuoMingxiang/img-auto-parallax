@@ -95,9 +95,7 @@ export function resetSettings(): void {
 /** Every other image on the page: the demo look. Spread and override per instance. */
 // Kebab-case attribute names, so the prerendered page carries them before it hydrates.
 export const pageProps = {
-  get 'idle'(): ParallaxIdle {
-    return reducedMotion.value ? 'none' : DEMO.idle
-  },
+  'idle': DEMO.idle,
   'smoothing': DEMO.smoothing,
   'focus-blur': DEMO.focusBlur,
   'focus-blur-on': DEMO.focusBlurOn,
@@ -127,6 +125,7 @@ export const parallaxProps = computed(() => ({
   trigger: settings.trigger,
   triggerTarget: settings.triggerTarget,
   idle: idleSelection.value,
+  ignoreReducedMotion: idleChosen.value && settings.idle === 'sway',
   // A string rather than an object, so the prerendered attribute is meaningful too.
   multiplier: `${settings.multiplierX} ${settings.multiplierY}`,
   disabled: settings.disabled,
@@ -159,6 +158,7 @@ export const changedAttributes = computed(() => {
   add('trigger', settings.trigger, LIBRARY_DEFAULTS.trigger)
   add('trigger-target', settings.triggerTarget, LIBRARY_DEFAULTS.triggerTarget)
   add('idle', idleSelection.value, LIBRARY_DEFAULTS.idle)
+  add('ignore-reduced-motion', idleChosen.value && settings.idle === 'sway', false)
   add('view', settings.depthView ? 'depth' : 'image', 'image')
   add('multiplier', settings.multiplierX === settings.multiplierY
     ? String(settings.multiplierX)
