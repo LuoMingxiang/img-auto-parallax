@@ -1,0 +1,67 @@
+<div aria-label="idle" data-slot="segmented-control" role="radiogroup" aria-orientation="horizontal" data-orientation="horizontal"><span data-slot="segmented-control-indicator" role="presentation" data-orientation="horizontal" data-activation-direction="left" data-visible="" style="--segmented-control-indicator-left: -3.4333288567722775e-7px; --segmented-control-indicator-right: 181.04700034333285px; --segmented-control-indicator-top: 0px; --segmented-control-indicator-bottom: 0px; --segmented-control-indicator-width: 181.031px; --segmented-control-indicator-height: 26px;"></span><button interestfor="v-52-hint-none" data-slot="segmented-control-item" role="radio" type="button" aria-checked="true" tabindex="0" data-checked="">none</button><input data-slot="segmented-control-input" type="radio" aria-hidden="true" tabindex="-1" value="none" style="position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0px; border: 0px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; opacity: 0; pointer-events: none;"><button interestfor="v-52-hint-sway" data-slot="segmented-control-item" role="radio" type="button" aria-checked="false" tabindex="-1" data-unchecked="">sway</button><input data-slot="segmented-control-input" type="radio" checked="" aria-hidden="true" tabindex="-1" value="sway" style="position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0px; border: 0px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; opacity: 0; pointer-events: none;"></div>
+default-reduce {
+  idle: 'none',
+  stats: {
+    renderer: 'webgl',
+    depthSource: 'precompiled',
+    depthTime: 435.20000000006985,
+    frames: 2
+  },
+  x: '0.0000',
+  y: '0.0000'
+}
+explicit-sway-start {
+  idle: 'sway',
+  stats: {
+    renderer: 'webgl',
+    depthSource: 'precompiled',
+    depthTime: 435.20000000006985,
+    frames: 29
+  },
+  x: '-0.5585',
+  y: '-0.3399'
+}
+explicit-sway-end {
+  idle: 'sway',
+  stats: {
+    renderer: 'webgl',
+    depthSource: 'precompiled',
+    depthTime: 435.20000000006985,
+    frames: 109
+  },
+  x: '-0.0980',
+  y: '-0.0593'
+}
+explicit-sway-after-cycle {
+  idle: 'sway',
+  stats: {
+    renderer: 'webgl',
+    depthSource: 'precompiled',
+    depthTime: 435.20000000006985,
+    frames: 125
+  },
+  x: '0.5361',
+  y: '-0.2997'
+}
+explicit-none-start {
+  idle: 'none',
+  stats: {
+    renderer: 'webgl',
+    depthSource: 'precompiled',
+    depthTime: 435.20000000006985,
+    frames: 168
+  },
+  x: '0.1765',
+  y: '-0.3030'
+}
+explicit-none-end {
+  idle: 'none',
+  stats: {
+    renderer: 'webgl',
+    depthSource: 'precompiled',
+    depthTime: 435.20000000006985,
+    frames: 168
+  },
+  x: '0.1765',
+  y: '-0.3030'
+}

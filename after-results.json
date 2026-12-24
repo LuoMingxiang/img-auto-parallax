@@ -1,0 +1,1089 @@
+{
+  "browser": "156.0.8078.79",
+  "url": "http://localhost:3000",
+  "cases": [
+    {
+      "label": "reduce:ready",
+      "time": 2684,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:1s",
+      "time": 4604.799999999988,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:2s",
+      "time": 5710.700000000012,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:3s",
+      "time": 6742.700000000012,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:4s",
+      "time": 7796.700000000012,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:5s",
+      "time": 8817,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:6s",
+      "time": 9860.600000000035,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:7s",
+      "time": 10875.600000000035,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:8s",
+      "time": 11985.100000000035,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:9s",
+      "time": 13028.799999999988,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:10s",
+      "time": 14086.400000000023,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:11s",
+      "time": 15104,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:12s",
+      "time": 16114.700000000012,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:13s",
+      "time": 17172.600000000035,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:14s",
+      "time": 18296.5,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:15s",
+      "time": 19315,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:16s",
+      "time": 20347,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 157.69999999995343,
+        "frames": 2
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:playground:start",
+      "time": 23910.5,
+      "reduce": true,
+      "tag": "<script type=\"module\">\n  import 'img-auto-parallax/define'\n</script>\n\n<img-auto-parallax\n  src=\"blossoms.jpg\"\n  alt=\"Pale blossoms on a branch against a blue sky\"\n  width=\"800\" height=\"1200\"\n  src-depth=\"blossoms.depth.png\"\n  focus-blur=\"0.4\"\n  focus-blur-on=\"hover\"\n  smoothing=\"300\"\n></img-auto-parallax>",
+      "src": "/images/blossoms.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 17.5,
+        "frames": 3
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "reduce:playground:8s",
+      "time": 32294.100000000035,
+      "reduce": true,
+      "tag": "<script type=\"module\">\n  import 'img-auto-parallax/define'\n</script>\n\n<img-auto-parallax\n  src=\"blossoms.jpg\"\n  alt=\"Pale blossoms on a branch against a blue sky\"\n  width=\"800\" height=\"1200\"\n  src-depth=\"blossoms.depth.png\"\n  focus-blur=\"0.4\"\n  focus-blur-on=\"hover\"\n  smoothing=\"300\"\n></img-auto-parallax>",
+      "src": "/images/blossoms.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 17.5,
+        "frames": 3
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "no-preference:ready",
+      "time": 2648.7000000000116,
+      "reduce": false,
+      "tag": "<img src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 93.09999999997672,
+        "frames": 4
+      },
+      "x": "-0.1668",
+      "y": "-0.1565",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:1s",
+      "time": 5051.400000000023,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 93.09999999997672,
+        "frames": 16
+      },
+      "x": "0.4959",
+      "y": "-0.2665",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:2s",
+      "time": 6189.700000000012,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 93.09999999997672,
+        "frames": 20
+      },
+      "x": "0.4178",
+      "y": "-0.1176",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:3s",
+      "time": 8345.400000000023,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/tokyo-street.jpg\" />",
+      "src": "/images/tokyo-street.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 93.09999999997672,
+        "frames": 28
+      },
+      "x": "-0.3804",
+      "y": "0.2331",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:4s",
+      "time": 9941.900000000023,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/bench.jpg\" />",
+      "src": "/images/bench.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 305.4000000000233,
+        "frames": 1
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:5s",
+      "time": 11551.299999999988,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/bench.jpg\" />",
+      "src": "/images/bench.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 305.4000000000233,
+        "frames": 3
+      },
+      "x": "0.1554",
+      "y": "0.0804",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:6s",
+      "time": 12660.900000000023,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/bench.jpg\" />",
+      "src": "/images/bench.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 305.4000000000233,
+        "frames": 5
+      },
+      "x": "0.3245",
+      "y": "0.0575",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:7s",
+      "time": 16001.299999999988,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/bench.jpg\" />",
+      "src": "/images/bench.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 305.4000000000233,
+        "frames": 14
+      },
+      "x": "-0.3579",
+      "y": "-0.2772",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:8s",
+      "time": 17604.900000000023,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/living-room.jpg\" />",
+      "src": "/images/living-room.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 515.6000000000349,
+        "frames": 1
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:9s",
+      "time": 19657.29999999999,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/living-room.jpg\" />",
+      "src": "/images/living-room.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 515.6000000000349,
+        "frames": 5
+      },
+      "x": "0.3684",
+      "y": "0.1058",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:10s",
+      "time": 21202.29999999999,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/living-room.jpg\" />",
+      "src": "/images/living-room.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 515.6000000000349,
+        "frames": 7
+      },
+      "x": "0.1784",
+      "y": "0.2200",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:11s",
+      "time": 23296.900000000023,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/living-room.jpg\" />",
+      "src": "/images/living-room.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 515.6000000000349,
+        "frames": 10
+      },
+      "x": "-0.2819",
+      "y": "0.2272",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:12s",
+      "time": 30660.099999999977,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 1967,
+        "frames": 2
+      },
+      "x": "0.0321",
+      "y": "-0.0110",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:13s",
+      "time": 32681.20000000001,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 1967,
+        "frames": 5
+      },
+      "x": "-0.2934",
+      "y": "0.1745",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:14s",
+      "time": 34292.79999999999,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 1967,
+        "frames": 8
+      },
+      "x": "-0.1648",
+      "y": "0.2427",
+      "playing": true,
+      "paused": false
+    },
+    {
+      "label": "no-preference:15s",
+      "time": 36563.29999999999,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/umbrellas.jpg\" />",
+      "src": "/images/umbrellas.jpg",
+      "idle": "sway",
+      "state": "loading",
+      "stats": {
+        "renderer": "static",
+        "depthSource": null,
+        "depthTime": null,
+        "frames": 0
+      },
+      "x": "0.0000",
+      "y": "0.0000",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "no-preference:16s",
+      "time": 39492.20000000001,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 14
+      },
+      "x": "-0.0313",
+      "y": "-0.0174",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:start",
+      "time": 43366.20000000001,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 27
+      },
+      "x": "0.2142",
+      "y": "0.0807",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:1s",
+      "time": 46100.5,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 39
+      },
+      "x": "0.2566",
+      "y": "0.0971",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:2s",
+      "time": 49369,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 45
+      },
+      "x": "0.2572",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:3s",
+      "time": 50390.20000000001,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:4s",
+      "time": 51411.29999999999,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:5s",
+      "time": 52557.59999999998,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:6s",
+      "time": 53582.29999999999,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:7s",
+      "time": 54616.59999999998,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:8s",
+      "time": 55660.40000000002,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:9s",
+      "time": 56686.90000000002,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:10s",
+      "time": 57709.70000000001,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:11s",
+      "time": 58723.90000000002,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:12s",
+      "time": 59761.90000000002,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:13s",
+      "time": 60776.5,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:14s",
+      "time": 61812.79999999999,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:15s",
+      "time": 62830.5,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "live-reduce:16s",
+      "time": 63852.59999999998,
+      "reduce": true,
+      "tag": "<img-auto-parallax src=\"/sheep.jpg\" />",
+      "src": "/images/sheep.jpg",
+      "idle": "none",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 46
+      },
+      "x": "0.2573",
+      "y": "0.0974",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "manual-selection:paused",
+      "time": 66900.29999999999,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/bench.jpg\" />",
+      "src": "/images/bench.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 22
+      },
+      "x": "0.1149",
+      "y": "0.0472",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "manual-selection:after-preference-cycle",
+      "time": 83976.40000000002,
+      "reduce": false,
+      "tag": "<img-auto-parallax src=\"/bench.jpg\" />",
+      "src": "/images/bench.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "shared",
+        "depthTime": null,
+        "frames": 63
+      },
+      "x": "0.2830",
+      "y": "-0.2373",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "no-preference:playground:start",
+      "time": 90394.29999999999,
+      "reduce": false,
+      "tag": "<script type=\"module\">\n  import 'img-auto-parallax/define'\n</script>\n\n<img-auto-parallax\n  src=\"blossoms.jpg\"\n  alt=\"Pale blossoms on a branch against a blue sky\"\n  width=\"800\" height=\"1200\"\n  src-depth=\"blossoms.depth.png\"\n  focus-blur=\"0.4\"\n  focus-blur-on=\"hover\"\n  smoothing=\"300\"\n  idle=\"sway\"\n></img-auto-parallax>",
+      "src": "/images/blossoms.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 162.10000000003492,
+        "frames": 20
+      },
+      "x": "-0.0566",
+      "y": "0.2731",
+      "playing": false,
+      "paused": false
+    },
+    {
+      "label": "no-preference:playground:8s",
+      "time": 99679.29999999999,
+      "reduce": false,
+      "tag": "<script type=\"module\">\n  import 'img-auto-parallax/define'\n</script>\n\n<img-auto-parallax\n  src=\"blossoms.jpg\"\n  alt=\"Pale blossoms on a branch against a blue sky\"\n  width=\"800\" height=\"1200\"\n  src-depth=\"blossoms.depth.png\"\n  focus-blur=\"0.4\"\n  focus-blur-on=\"hover\"\n  smoothing=\"300\"\n  idle=\"sway\"\n></img-auto-parallax>",
+      "src": "/images/blossoms.jpg",
+      "idle": "sway",
+      "state": "ready",
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 162.10000000003492,
+        "frames": 65
+      },
+      "x": "0.4979",
+      "y": "0.2708",
+      "playing": false,
+      "paused": false
+    }
+  ]
+}
