@@ -9,6 +9,7 @@ import GyroBanner from './components/GyroBanner.vue'
 import LayerStack from './components/LayerStack.vue'
 import Playground from './components/Playground.vue'
 import Zoom from './components/Zoom.vue'
+import { useHeroAutoplay } from './composables/heroAutoplay'
 import { depthFor, pageProps, usesTouchInput } from './composables/settings'
 import { gallery, photos } from './gallery'
 
@@ -156,7 +157,7 @@ const heroImages = [
   photos.umbrellas,
 ]
 const heroIndex = ref(0)
-const heroAutoplay = ref(false)
+const heroAutoplay = useHeroAutoplay()
 const heroFigure = ref<HTMLElement>()
 const gyroCode = code('gyro')
 
@@ -251,7 +252,6 @@ const heroRatio = computed(() => {
 watch(heroIndex, finishHeroIntro)
 
 onMounted(() => {
-  heroAutoplay.value = !matchMedia('(prefers-reduced-motion: reduce)').matches
   // A phone can already be tilting on first paint. An early tap also copies this
   // photo's settings into the viewer, so its strength must be ready from the start.
   if (usesTouchInput())
