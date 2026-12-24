@@ -1,0 +1,1 @@
+PASS: baseline sway ignores initial and runtime reduce; built package honors both, resumes, preserves explicit play/pause and hover; actual WebGL; no source-module preload.

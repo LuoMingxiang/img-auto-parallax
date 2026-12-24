@@ -1,0 +1,532 @@
+{
+  "phase": "before",
+  "browser": "156.0.8078.79",
+  "module": "src/define.ts",
+  "samples": [
+    {
+      "label": "initial-reduce:start",
+      "at": 6300.399999999907,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 12
+      },
+      "x": "0.2318",
+      "y": "0.0898"
+    },
+    {
+      "label": "initial-reduce:1s",
+      "at": 12978.100000000093,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 55
+      },
+      "x": "0.3159",
+      "y": "0.1665"
+    },
+    {
+      "label": "initial-reduce:2s",
+      "at": 15489.30000000028,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 73
+      },
+      "x": "-0.5906",
+      "y": "0.3280"
+    },
+    {
+      "label": "initial-reduce:3s",
+      "at": 18193.899999999907,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 91
+      },
+      "x": "0.4765",
+      "y": "-0.1073"
+    },
+    {
+      "label": "initial-reduce:4s",
+      "at": 20758,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 108
+      },
+      "x": "-0.0656",
+      "y": "-0.3388"
+    },
+    {
+      "label": "initial-reduce:5s",
+      "at": 23160.399999999907,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 128
+      },
+      "x": "-0.4620",
+      "y": "-0.0006"
+    },
+    {
+      "label": "initial-reduce:6s",
+      "at": 25788.80000000028,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 148
+      },
+      "x": "0.5868",
+      "y": "0.3468"
+    },
+    {
+      "label": "initial-reduce:7s",
+      "at": 27865,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 172
+      },
+      "x": "-0.1303",
+      "y": "0.1457"
+    },
+    {
+      "label": "initial-reduce:8s",
+      "at": 30149.5,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 192
+      },
+      "x": "-0.5145",
+      "y": "-0.2389"
+    },
+    {
+      "label": "initial-reduce:9s",
+      "at": 32676,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 212
+      },
+      "x": "0.5800",
+      "y": "-0.2567"
+    },
+    {
+      "label": "initial-reduce:10s",
+      "at": 35372.89999999991,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 229
+      },
+      "x": "-0.2943",
+      "y": "0.2011"
+    },
+    {
+      "label": "initial-reduce:11s",
+      "at": 38459.30000000028,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 247
+      },
+      "x": "0.1406",
+      "y": "0.2241"
+    },
+    {
+      "label": "initial-reduce:12s",
+      "at": 41009.60000000009,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 263
+      },
+      "x": "0.3514",
+      "y": "-0.2274"
+    },
+    {
+      "label": "initial-reduce:13s",
+      "at": 44079.39999999991,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 282
+      },
+      "x": "-0.4969",
+      "y": "-0.2095"
+    },
+    {
+      "label": "initial-reduce:14s",
+      "at": 46448,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 302
+      },
+      "x": "0.5226",
+      "y": "0.2221"
+    },
+    {
+      "label": "initial-reduce:15s",
+      "at": 48768.700000000186,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 320
+      },
+      "x": "-0.0651",
+      "y": "0.3045"
+    },
+    {
+      "label": "initial-reduce:16s",
+      "at": 51067.80000000028,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 341
+      },
+      "x": "-0.5078",
+      "y": "-0.0702"
+    },
+    {
+      "label": "live-no-preference:start",
+      "at": 56307.39999999991,
+      "reduce": false,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 380
+      },
+      "x": "-0.3268",
+      "y": "0.0306"
+    },
+    {
+      "label": "live-no-preference:1s",
+      "at": 60975.89999999991,
+      "reduce": false,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 429
+      },
+      "x": "0.5902",
+      "y": "0.1199"
+    },
+    {
+      "label": "live-no-preference:2s",
+      "at": 63066.5,
+      "reduce": false,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 453
+      },
+      "x": "-0.2340",
+      "y": "-0.2569"
+    },
+    {
+      "label": "live-no-preference:3s",
+      "at": 65463.200000000186,
+      "reduce": false,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 476
+      },
+      "x": "-0.3185",
+      "y": "-0.2798"
+    },
+    {
+      "label": "live-no-preference:4s",
+      "at": 67571.3999999999,
+      "reduce": false,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 499
+      },
+      "x": "0.5746",
+      "y": "0.0905"
+    },
+    {
+      "label": "live-no-preference:5s",
+      "at": 70001.5,
+      "reduce": false,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 523
+      },
+      "x": "-0.1397",
+      "y": "0.3482"
+    },
+    {
+      "label": "live-no-preference:6s",
+      "at": 71905.5,
+      "reduce": false,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 548
+      },
+      "x": "-0.5177",
+      "y": "0.1315"
+    },
+    {
+      "label": "live-no-preference:7s",
+      "at": 73792.5,
+      "reduce": false,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 574
+      },
+      "x": "0.3380",
+      "y": "-0.2166"
+    },
+    {
+      "label": "live-no-preference:8s",
+      "at": 75699.6000000001,
+      "reduce": false,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 599
+      },
+      "x": "0.4159",
+      "y": "-0.3402"
+    },
+    {
+      "label": "live-reduce:start",
+      "at": 78857.5,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 636
+      },
+      "x": "-0.5502",
+      "y": "0.1310"
+    },
+    {
+      "label": "live-reduce:1s",
+      "at": 84962.5,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 673
+      },
+      "x": "-0.5021",
+      "y": "-0.2102"
+    },
+    {
+      "label": "live-reduce:2s",
+      "at": 87808.80000000028,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 691
+      },
+      "x": "0.3055",
+      "y": "-0.2489"
+    },
+    {
+      "label": "live-reduce:3s",
+      "at": 90761,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 711
+      },
+      "x": "-0.0582",
+      "y": "0.2765"
+    },
+    {
+      "label": "live-reduce:4s",
+      "at": 93045.20000000019,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 736
+      },
+      "x": "-0.5381",
+      "y": "0.2945"
+    },
+    {
+      "label": "live-reduce:5s",
+      "at": 95219.70000000019,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 760
+      },
+      "x": "0.5079",
+      "y": "-0.1247"
+    },
+    {
+      "label": "live-reduce:6s",
+      "at": 97463.70000000019,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 784
+      },
+      "x": "0.1481",
+      "y": "-0.3487"
+    },
+    {
+      "label": "live-reduce:7s",
+      "at": 100274.3999999999,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 800
+      },
+      "x": "-0.4965",
+      "y": "-0.0282"
+    },
+    {
+      "label": "live-reduce:8s",
+      "at": 102987,
+      "reduce": true,
+      "idle": "sway",
+      "override": false,
+      "stats": {
+        "renderer": "webgl",
+        "depthSource": "precompiled",
+        "depthTime": 179.20000000018626,
+        "frames": 818
+      },
+      "x": "0.5882",
+      "y": "0.3472"
+    }
+  ]
+}

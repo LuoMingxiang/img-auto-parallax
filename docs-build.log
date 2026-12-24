@@ -29,7 +29,7 @@ Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
   - import "./storage" without a file extension (../packages/img-auto-parallax/src/preprocess.ts:4:36). Add the file extension
 Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
 vite v8.4.0 building client environment for production...
-[plugin img-auto-parallax:depth-maps] depth maps: 0 generated, 24 up to date (0.0s)
+[plugin img-auto-parallax:depth-maps] depth maps: 0 generated, 24 up to date (0.3s)
 transforming...
 ✓ 373 modules transformed.
 rendering chunks...
@@ -39,26 +39,27 @@ dist/.vite/ssr-manifest.json                                   57.26 kB │ gzip
 dist/assets/fastdepth-320x256-Dk0gS0Fx.onnx                 5,420.45 kB
 dist/assets/depth-anything-v2-small-q4f16-Cz9CJBAm.onnx    19,126.26 kB
 dist/assets/ort-wasm-simd-threaded.asyncify-AkdHdxrx.wasm  28,747.73 kB │ gzip: 7,279.10 kB
-dist/assets/app-MVIWd1Ek.css                                   48.00 kB │ gzip:    10.34 kB
+dist/assets/app-D1l07dgt.css                                   48.00 kB │ gzip:    10.34 kB
 dist/assets/rolldown-runtime-DLP-1RW4.js                        0.60 kB │ gzip:     0.40 kB
-dist/assets/dist-D97ulead.js                                    0.73 kB │ gzip:     0.42 kB
-dist/assets/webgl-B5t7bMiI.js                                   4.16 kB │ gzip:     1.88 kB
-dist/assets/sheet-presentation-C65Njg6D.js                     29.40 kB │ gzip:    11.09 kB
+dist/assets/dist-BhpKGyn_.js                                    0.73 kB │ gzip:     0.42 kB
+dist/assets/webgl-C3Nno0nz.js                                   4.16 kB │ gzip:     1.88 kB
+dist/assets/sheet-presentation-DOEAhuDQ.js                     29.40 kB │ gzip:    11.08 kB
 dist/assets/ort.webgpu.bundle.min-D_yyLf9w.js                 119.61 kB │ gzip:    38.82 kB
-dist/assets/app-FQVWDCmi.js                                   817.64 kB │ gzip:   226.68 kB
+dist/assets/app-D0KXTkNk.js                                   820.06 kB │ gzip:   227.05 kB
 
 [plugin builtin:vite-reporter] 
 (!) Some chunks are larger than 500 kB after minification. Consider:
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-✓ built in 5.23s
-[PLUGIN_TIMINGS] JavaScript callbacks ran for 4.2s of the 5.2s build (81%).
+✓ built in 15.10s
+[PLUGIN_TIMINGS] JavaScript callbacks ran for 12.1s of the 15.1s build (80%).
 
-  total  %build  calls    avg   max  callback
-   1.5s     28%    355  4.1ms  1.5s  plugin docs:code · load
-   1.4s     26%      6  228ms  1.4s  plugin unocss:global:build:generate · renderChunk
-      -       -      2      -     -  plugin vite:asset-import-meta-url · transform
+  total  %build  calls    avg    max  callback
+   5.0s     33%    355   14ms   5.0s  plugin docs:code · load
+   3.2s     21%      6  537ms   3.2s  plugin unocss:global:build:generate · renderChunk
+   1.4s      9%     25   55ms  654ms  plugin vite:vue · transform
+      -       -      2      -      -  plugin vite:asset-import-meta-url · transform
 
 A "-" means calls of that hook overlapped, so their times include other work.
 To see how much CPU time that hook uses, run the build with `node --cpu-prof`.
@@ -86,13 +87,13 @@ transforming...
 ✓ 110 modules transformed.
 rendering chunks...
 computing gzip size...
-.vite-ssg-temp/yml62hsjul/assets/webgl-0SBST0c3.js                    5.88 kB │ gzip:   2.25 kB
-.vite-ssg-temp/yml62hsjul/assets/ort.webgpu.bundle.min-CplUywF_.js  162.24 kB │ gzip:  45.54 kB
-.vite-ssg-temp/yml62hsjul/main.mjs                                  598.65 kB │ gzip: 108.83 kB
+.vite-ssg-temp/x0k81kvah4/assets/webgl-0SBST0c3.js                    5.88 kB │ gzip:   2.25 kB
+.vite-ssg-temp/x0k81kvah4/assets/ort.webgpu.bundle.min-CplUywF_.js  162.24 kB │ gzip:  45.54 kB
+.vite-ssg-temp/x0k81kvah4/main.mjs                                  601.84 kB │ gzip: 109.30 kB
 
-✓ built in 2.48s
+✓ built in 2.98s
 
 [vite-ssg] Rendering Pages... (1)
-dist/index.html       201.13 KiB
+dist/index.html       201.75 KiB
 
 [vite-ssg] Build finished.

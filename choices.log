@@ -1,67 +1,88 @@
 <div aria-label="idle" data-slot="segmented-control" role="radiogroup" aria-orientation="horizontal" data-orientation="horizontal"><span data-slot="segmented-control-indicator" role="presentation" data-orientation="horizontal" data-activation-direction="left" data-visible="" style="--segmented-control-indicator-left: -3.4333288567722775e-7px; --segmented-control-indicator-right: 181.04700034333285px; --segmented-control-indicator-top: 0px; --segmented-control-indicator-bottom: 0px; --segmented-control-indicator-width: 181.031px; --segmented-control-indicator-height: 26px;"></span><button interestfor="v-52-hint-none" data-slot="segmented-control-item" role="radio" type="button" aria-checked="true" tabindex="0" data-checked="">none</button><input data-slot="segmented-control-input" type="radio" aria-hidden="true" tabindex="-1" value="none" style="position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0px; border: 0px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; opacity: 0; pointer-events: none;"><button interestfor="v-52-hint-sway" data-slot="segmented-control-item" role="radio" type="button" aria-checked="false" tabindex="-1" data-unchecked="">sway</button><input data-slot="segmented-control-input" type="radio" checked="" aria-hidden="true" tabindex="-1" value="sway" style="position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0px; border: 0px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; opacity: 0; pointer-events: none;"></div>
 default-reduce {
   idle: 'none',
+  override: false,
   stats: {
     renderer: 'webgl',
     depthSource: 'precompiled',
-    depthTime: 435.20000000006985,
-    frames: 2
+    depthTime: 87,
+    frames: 3
   },
   x: '0.0000',
   y: '0.0000'
 }
 explicit-sway-start {
   idle: 'sway',
+  override: true,
   stats: {
     renderer: 'webgl',
     depthSource: 'precompiled',
-    depthTime: 435.20000000006985,
-    frames: 29
+    depthTime: 87,
+    frames: 36
   },
-  x: '-0.5585',
-  y: '-0.3399'
+  x: '0.2908',
+  y: '-0.2470'
 }
 explicit-sway-end {
   idle: 'sway',
+  override: true,
   stats: {
     renderer: 'webgl',
     depthSource: 'precompiled',
-    depthTime: 435.20000000006985,
-    frames: 109
+    depthTime: 87,
+    frames: 90
   },
-  x: '-0.0980',
-  y: '-0.0593'
+  x: '0.2751',
+  y: '0.3419'
 }
+explicit sway snippet <script type="module">
+  import 'img-auto-parallax/define'
+</script>
+
+<img-auto-parallax
+  src="blossoms.jpg"
+  alt="Pale blossoms on a branch against a blue sky"
+  width="800" height="1200"
+  src-depth="blossoms.depth.png"
+  focus-blur="0.4"
+  focus-blur-on="hover"
+  smoothing="300"
+  idle="sway"
+  ignore-reduced-motion
+></img-auto-parallax>
 explicit-sway-after-cycle {
   idle: 'sway',
+  override: true,
   stats: {
     renderer: 'webgl',
     depthSource: 'precompiled',
-    depthTime: 435.20000000006985,
-    frames: 125
+    depthTime: 87,
+    frames: 121
   },
-  x: '0.5361',
-  y: '-0.2997'
+  x: '0.4237',
+  y: '-0.2610'
 }
 explicit-none-start {
   idle: 'none',
+  override: false,
   stats: {
     renderer: 'webgl',
     depthSource: 'precompiled',
-    depthTime: 435.20000000006985,
-    frames: 168
+    depthTime: 87,
+    frames: 158
   },
-  x: '0.1765',
-  y: '-0.3030'
+  x: '-0.1447',
+  y: '-0.0438'
 }
 explicit-none-end {
   idle: 'none',
+  override: false,
   stats: {
     renderer: 'webgl',
     depthSource: 'precompiled',
-    depthTime: 435.20000000006985,
-    frames: 168
+    depthTime: 87,
+    frames: 158
   },
-  x: '0.1765',
-  y: '-0.3030'
+  x: '-0.1447',
+  y: '-0.0438'
 }

@@ -1,0 +1,110 @@
+
+ RUN  v5.1.2 /workspace/img-auto-parallax
+
+ ❯ |img-auto-parallax| test/reduced-motion.test.ts (4 tests | 4 failed) 62ms
+   ❯ idle sway and reduced motion (4)
+     × keeps the initial frame still under reduce without changing the configured idle mode 32ms
+     × stops at the rendered position, wakes on resume, and keeps an explicit pause 6ms
+     × preserves hover and manual input under reduce 15ms
+     × removes the media listener and rereads the preference when reconnected 6ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |img-auto-parallax| test/reduced-motion.test.ts > idle sway and reduced motion > keeps the initial frame still under reduce without changing the configured idle mode
+AssertionError: expected [ -0.4947543006623371, …(1) ] to deeply equal [ +0, +0 ]
+
+- Expected
++ Received
+
+  [
+-   0,
+-   0,
++   -0.4947543006623371,
++   0.3483527558275908,
+  ]
+
+ ❯ test/reduced-motion.test.ts:29:36
+     27|     const motion = createParallaxMotion({ idle: 'sway', trigger: 'manu…
+     28|     motion.connect()
+     29|     expect(motion.step(0).pointer).toEqual([0, 0])
+       |                                    ^
+     30|     expect(motion.step(16000)).toMatchObject({ pointer: [0, 0], active…
+     31|     motion.dispose()
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  |img-auto-parallax| test/reduced-motion.test.ts > idle sway and reduced motion > stops at the rendered position, wakes on resume, and keeps an explicit pause
+AssertionError: expected [ -0.18586127664698232, …(1) ] to deeply equal [ -0.03039046188330175, …(1) ]
+
+- Expected
++ Received
+
+  [
+-   -0.03039046188330175,
+-   0.015280870658124985,
++   -0.18586127664698232,
++   0.08763617275071904,
+  ]
+
+ ❯ test/reduced-motion.test.ts:42:38
+     40|     expect(before.some(value => value !== 0)).toBe(true)
+     41|     media.set(true)
+     42|     expect(motion.step(200).pointer).toEqual(before)
+       |                                      ^
+     43|     expect(motion.step(16000).pointer).toEqual(before)
+     44|     onChange.mockClear()
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  |img-auto-parallax| test/reduced-motion.test.ts > idle sway and reduced motion > preserves hover and manual input under reduce
+AssertionError: expected [ -0.5866949119636491, …(1) ] to deeply equal [ +0, +0 ]
+
+- Expected
++ Received
+
+  [
+-   0,
+-   0,
++   -0.5866949119636491,
++   -0.10146925256690137,
+  ]
+
+ ❯ test/reduced-motion.test.ts:66:38
+     64|     expect(motion.step(100).pointer).toEqual([0.5, -0.5])
+     65|     element.dispatchEvent(new PointerEvent('pointerleave', { pointerTy…
+     66|     expect(motion.step(200).pointer).toEqual([0, 0])
+       |                                      ^
+     67|     motion.setPointer(-0.4, 0.7)
+     68|     expect(motion.step(300).pointer).toEqual([-0.4, 0.7])
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  |img-auto-parallax| test/reduced-motion.test.ts > idle sway and reduced motion > removes the media listener and rereads the preference when reconnected
+AssertionError: expected [ 0.014060702547282766, …(1) ] to deeply equal [ +0, +0 ]
+
+- Expected
++ Received
+
+  [
+-   0,
+-   0,
++   0.014060702547282766,
++   -0.015296940328521217,
+  ]
+
+ ❯ test/reduced-motion.test.ts:83:38
+     81|     motion.connect()
+     82|     motion.reset()
+     83|     expect(motion.step(100).pointer).toEqual([0, 0])
+       |                                      ^
+     84|     onChange.mockClear()
+     85|     media.set(false)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  4 failed (4)
+   Start at  15:45:45
+   Duration  3.51s (environment 80%, transform 10%, import 7%, tests 3%, worker 1%)
+

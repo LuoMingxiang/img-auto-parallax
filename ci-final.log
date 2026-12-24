@@ -7,20 +7,20 @@ $ turbo run typecheck
    • Running typecheck in 5 packages
    • Remote caching disabled
 
-img-auto-parallax:typecheck: cache hit, replaying logs 86145a6eedfce1c9
-docs:typecheck: cache hit, replaying logs 1c38b8ad1cf83806
-img-auto-parallax:typecheck: $ tsc
-docs:typecheck: $ vue-tsc --noEmit
 labs:typecheck: cache hit, replaying logs 08d758308b0d681b
 labs:typecheck: $ tsc --noEmit
-img-auto-parallax-build:typecheck: cache hit, replaying logs 055a6afec9b63f4d
-img-auto-parallax-build:typecheck: $ tsc
+docs:typecheck: cache miss, executing c483494b40a3dc42
+img-auto-parallax:typecheck: cache miss, executing b82d5fe4d6b0de19
 img-auto-parallax-cdn:typecheck: cache hit, replaying logs 0ceb014b9ba06085
 img-auto-parallax-cdn:typecheck: $ tsc
+img-auto-parallax-build:typecheck: cache hit, replaying logs 055a6afec9b63f4d
+img-auto-parallax-build:typecheck: $ tsc
+img-auto-parallax:typecheck: $ tsc
+docs:typecheck: $ vue-tsc --noEmit
 
  Tasks:    5 successful, 5 total
-Cached:    5 cached, 5 total
-  Time:    36ms >>> FULL TURBO
+Cached:    3 cached, 5 total
+  Time:    15.201s 
 
 $ knip
 
@@ -38,7 +38,7 @@ $ turbo run build --filter=./packages/*
    • Running build in 3 packages
    • Remote caching disabled
 
-img-auto-parallax:build: cache hit, replaying logs 3c1a25857f0c64d5
+img-auto-parallax:build: cache miss, executing 1e5e5995e7a46a06
 img-auto-parallax:build: $ tsdown
 img-auto-parallax:build: ℹ tsdown v0.23.7 powered by rolldown v1.3.4
 img-auto-parallax:build: ℹ config file: /workspace/img-auto-parallax/packages/img-auto-parallax/tsdown.config.ts 
@@ -46,28 +46,29 @@ img-auto-parallax:build: ℹ entry: src/index.ts, src/define.ts, src/primitives.
 img-auto-parallax:build: ℹ target: node22.0.0
 img-auto-parallax:build: ℹ tsconfig: tsconfig.json
 img-auto-parallax:build: ℹ Build start
+img-auto-parallax:build: ℹ Cleaning 17 files
 img-auto-parallax:build: ℹ dist/primitives.mjs               1.51 kB │ gzip:  0.58 kB
 img-auto-parallax:build: ℹ dist/index.mjs                    0.74 kB │ gzip:  0.34 kB
 img-auto-parallax:build: ℹ dist/internal.mjs                 0.26 kB │ gzip:  0.22 kB
 img-auto-parallax:build: ℹ dist/define.mjs                   0.11 kB │ gzip:  0.10 kB
 img-auto-parallax:build: ℹ dist/types.mjs                    0.00 kB │ gzip:  0.02 kB
-img-auto-parallax:build: ℹ dist/viewport-uecUUBi9.mjs      177.14 kB │ gzip: 31.80 kB
-img-auto-parallax:build: ℹ dist/src-BK3nNbvj.mjs            48.20 kB │ gzip: 13.62 kB
+img-auto-parallax:build: ℹ dist/viewport-BqpFyjI3.mjs      177.99 kB │ gzip: 31.94 kB
+img-auto-parallax:build: ℹ dist/src-KfCD06Wb.mjs            48.73 kB │ gzip: 13.74 kB
 img-auto-parallax:build: ℹ dist/models-KDzoHZiE.mjs         19.54 kB │ gzip:  6.62 kB
-img-auto-parallax:build: ℹ dist/webgl-BNK1xm9K.mjs           5.91 kB │ gzip:  2.25 kB
+img-auto-parallax:build: ℹ dist/webgl-Bs506_Sz.mjs           5.91 kB │ gzip:  2.25 kB
 img-auto-parallax:build: ℹ dist/primitives.d.mts             3.92 kB │ gzip:  1.36 kB
 img-auto-parallax:build: ℹ dist/types.d.mts                  2.34 kB │ gzip:  0.73 kB
 img-auto-parallax:build: ℹ dist/index.d.mts                  2.28 kB │ gzip:  0.84 kB
 img-auto-parallax:build: ℹ dist/internal.d.mts               0.57 kB │ gzip:  0.30 kB
 img-auto-parallax:build: ℹ dist/define.d.mts                 0.01 kB │ gzip:  0.03 kB
-img-auto-parallax:build: ℹ dist/element-DU5rsdZw.d.mts      37.97 kB │ gzip: 11.38 kB
+img-auto-parallax:build: ℹ dist/element-Eq49OUg-.d.mts      38.50 kB │ gzip: 11.50 kB
 img-auto-parallax:build: ℹ dist/preprocess-KEwt5Gje.d.mts    4.60 kB │ gzip:  1.89 kB
 img-auto-parallax:build: ℹ dist/depth-map-BY3JA7P4.d.mts     1.66 kB │ gzip:  0.78 kB
-img-auto-parallax:build: ℹ 17 files, total: 306.76 kB
-img-auto-parallax:build: [PLUGIN_TIMINGS] JavaScript callbacks ran for 3.5s of the 3.6s build (98%).
+img-auto-parallax:build: ℹ 17 files, total: 308.68 kB
+img-auto-parallax:build: [PLUGIN_TIMINGS] JavaScript callbacks ran for 7.0s of the 7.3s build (96%).
 img-auto-parallax:build: 
 img-auto-parallax:build:   total  %build  calls    avg   max  callback
-img-auto-parallax:build:    3.1s     85%     20  154ms  2.9s  plugin rolldown-plugin-dts:generate · load
+img-auto-parallax:build:    6.3s     87%     20  317ms  5.8s  plugin rolldown-plugin-dts:generate · load
 img-auto-parallax:build:       -       -    196      -     -  plugin rolldown-plugin-dts:resolver · resolveId
 img-auto-parallax:build:       -       -     20      -     -  plugin rolldown-plugin-dts:fake-js · transform
 img-auto-parallax:build: 
@@ -76,31 +77,33 @@ img-auto-parallax:build: To see how much CPU time that hook uses, run the build 
 img-auto-parallax:build: 
 img-auto-parallax:build: Learn more at https://rolldown.rs/reference/InputOptions.checks#bundlertimings
 img-auto-parallax:build: 
-img-auto-parallax:build: ✔ Build complete in 4116ms
-img-auto-parallax:build: ✔ [publint] No issues found (880ms)
-img-auto-parallax-cdn:build: cache hit, replaying logs 4c8080c71ab0026c
-img-auto-parallax-cdn:build: $ tsdown
-img-auto-parallax-cdn:build: ℹ tsdown v0.23.7 powered by rolldown v1.3.4
-img-auto-parallax-cdn:build: ℹ config file: /workspace/img-auto-parallax/packages/img-auto-parallax-cdn/tsdown.config.ts 
-img-auto-parallax-cdn:build: ℹ entry: ../img-auto-parallax/src/index.ts, ../img-auto-parallax/src/define.ts
-img-auto-parallax-cdn:build: ℹ tsconfig: tsconfig.json
-img-auto-parallax-cdn:build: ℹ Build start
-img-auto-parallax-cdn:build: ℹ dist/index.mjs                             0.36 kB │ gzip:  0.24 kB
-img-auto-parallax-cdn:build: ℹ dist/define.mjs                            0.04 kB │ gzip:  0.06 kB
-img-auto-parallax-cdn:build: ℹ dist/src-CQcw6EdC.mjs                    304.15 kB │ gzip: 82.64 kB
-img-auto-parallax-cdn:build: ℹ dist/ort.webgpu.bundle.min-CtRM-3X2.mjs  120.66 kB │ gzip: 38.83 kB
-img-auto-parallax-cdn:build: ℹ dist/webgl-BBiK6qR7.mjs                    4.16 kB │ gzip:  1.88 kB
-img-auto-parallax-cdn:build: ℹ dist/dist-C1cFfBz8.mjs                     0.74 kB │ gzip:  0.43 kB
-img-auto-parallax-cdn:build: ℹ 6 files, total: 430.11 kB
-img-auto-parallax-cdn:build: ✔ Build complete in 913ms
-img-auto-parallax-build:build: cache hit, replaying logs f9ff1c2733df7756
+img-auto-parallax:build: ✔ Build complete in 7603ms
+img-auto-parallax:build: ✔ [publint] No issues found (3998ms)
+img-auto-parallax-build:build: cache miss, executing 5956ef181363fb1a
+img-auto-parallax-cdn:build: cache miss, executing b48623ae544fb560
 img-auto-parallax-build:build: $ tsdown
+img-auto-parallax-cdn:build: $ tsdown
 img-auto-parallax-build:build: ℹ tsdown v0.23.7 powered by rolldown v1.3.4
+img-auto-parallax-cdn:build: ℹ tsdown v0.23.7 powered by rolldown v1.3.4
 img-auto-parallax-build:build: ℹ config file: /workspace/img-auto-parallax/packages/img-auto-parallax-build/tsdown.config.ts 
 img-auto-parallax-build:build: ℹ entry: src/node.ts, src/cli.ts, src/vite.ts
 img-auto-parallax-build:build: ℹ target: node22.0.0
 img-auto-parallax-build:build: ℹ tsconfig: tsconfig.json
 img-auto-parallax-build:build: ℹ Build start
+img-auto-parallax-build:build: ℹ Cleaning 7 files
+img-auto-parallax-cdn:build: ℹ config file: /workspace/img-auto-parallax/packages/img-auto-parallax-cdn/tsdown.config.ts 
+img-auto-parallax-cdn:build: ℹ entry: ../img-auto-parallax/src/index.ts, ../img-auto-parallax/src/define.ts
+img-auto-parallax-cdn:build: ℹ tsconfig: tsconfig.json
+img-auto-parallax-cdn:build: ℹ Build start
+img-auto-parallax-cdn:build: ℹ Cleaning 8 files
+img-auto-parallax-cdn:build: ℹ dist/index.mjs                             0.36 kB │ gzip:  0.24 kB
+img-auto-parallax-cdn:build: ℹ dist/define.mjs                            0.04 kB │ gzip:  0.06 kB
+img-auto-parallax-cdn:build: ℹ dist/src-BXljg8pS.mjs                    304.90 kB │ gzip: 82.84 kB
+img-auto-parallax-cdn:build: ℹ dist/ort.webgpu.bundle.min-CtRM-3X2.mjs  120.66 kB │ gzip: 38.83 kB
+img-auto-parallax-cdn:build: ℹ dist/webgl-DiDEjVtn.mjs                    4.16 kB │ gzip:  1.88 kB
+img-auto-parallax-cdn:build: ℹ dist/dist-C9Eg_tR3.mjs                     0.74 kB │ gzip:  0.43 kB
+img-auto-parallax-cdn:build: ℹ 6 files, total: 430.86 kB
+img-auto-parallax-cdn:build: ✔ Build complete in 1513ms
 img-auto-parallax-build:build: ℹ Granting execute permission to dist/cli.mjs
 img-auto-parallax-build:build: ℹ dist/cli.mjs            2.49 kB │ gzip: 1.12 kB
 img-auto-parallax-build:build: ℹ dist/vite.mjs           0.88 kB │ gzip: 0.49 kB
@@ -110,12 +113,27 @@ img-auto-parallax-build:build: ℹ dist/node.d.mts         2.89 kB │ gzip: 1.3
 img-auto-parallax-build:build: ℹ dist/vite.d.mts         0.52 kB │ gzip: 0.34 kB
 img-auto-parallax-build:build: ℹ dist/cli.d.mts          0.01 kB │ gzip: 0.03 kB
 img-auto-parallax-build:build: ℹ 7 files, total: 15.61 kB
-img-auto-parallax-build:build: ✔ Build complete in 3060ms
-img-auto-parallax-build:build: ✔ [publint] No issues found (16ms)
+img-auto-parallax-build:build: [PLUGIN_TIMINGS] JavaScript callbacks ran for 4.9s of the 4.9s build (99%).
+img-auto-parallax-build:build: 
+img-auto-parallax-build:build:   total  %build  calls   avg   max  callback
+img-auto-parallax-build:build:    4.7s     96%     99  47ms  4.6s  plugin img-auto-parallax:internal · resolveId
+img-auto-parallax-build:build:    4.6s     94%      3  1.5s  4.6s  plugin rolldown-plugin-dts:generate · load
+img-auto-parallax-build:build:       -       -     31     -     -  plugin tsdown:deps · resolveId
+img-auto-parallax-build:build:       -       -      8     -     -  plugin rolldown-plugin-dts:resolver · resolveId
+img-auto-parallax-build:build:       -       -      3     -     -  plugin rolldown-plugin-dts:fake-js · transform
+img-auto-parallax-build:build: 
+img-auto-parallax-build:build: A "-" means calls of that hook overlapped, so their times include other work.
+img-auto-parallax-build:build: To see how much CPU time that hook uses, run the build with `node --cpu-prof`.
+img-auto-parallax-build:build: Some callbacks overlapped, so the rows add up to more than 4.9s.
+img-auto-parallax-build:build: 
+img-auto-parallax-build:build: Learn more at https://rolldown.rs/reference/InputOptions.checks#bundlertimings
+img-auto-parallax-build:build: 
+img-auto-parallax-build:build: ✔ Build complete in 5911ms
+img-auto-parallax-build:build: ✔ [publint] No issues found (32ms)
 
  Tasks:    3 successful, 3 total
-Cached:    3 cached, 3 total
-  Time:    106ms >>> FULL TURBO
+Cached:    0 cached, 3 total
+  Time:    35.278s 
 
 $ vitest --run
 
@@ -125,12 +143,12 @@ $ vitest --run
 0 generated, 0 up to date, in 0.0s
 0 generated, 0 up to date, in 0.0s
 
- Test Files  12 passed (12)
-      Tests  97 passed (97)
-   Start at  15:17:06
-   Duration  19.85s (environment 76%, tests 10%, import 8%, transform 3%, worker 2%)
+ Test Files  13 passed (13)
+      Tests  103 passed (103)
+   Start at  15:49:37
+   Duration  10.86s (environment 65%, tests 20%, import 8%, transform 4%, worker 3%)
 
-Environment  |img-auto-parallax| happy-dom was created 9 times · 10.41s total, 78% of tracked time
+Environment  |img-auto-parallax| happy-dom was created 10 times · 5.24s total, 70% of tracked time
              create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
              learn more: https://vitest.dev/guide/improving-performance#test-environments
 
