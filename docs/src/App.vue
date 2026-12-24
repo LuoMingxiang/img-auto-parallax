@@ -9,7 +9,7 @@ import GyroBanner from './components/GyroBanner.vue'
 import LayerStack from './components/LayerStack.vue'
 import Playground from './components/Playground.vue'
 import Zoom from './components/Zoom.vue'
-import { depthFor, pageProps, usesTouchInput } from './composables/settings'
+import { depthFor, pageProps, reducedMotion, usesTouchInput } from './composables/settings'
 import { gallery, photos } from './gallery'
 
 const GITHUB = 'https://github.com/antfu/img-auto-parallax'
@@ -250,8 +250,17 @@ const heroRatio = computed(() => {
 })
 watch(heroIndex, finishHeroIntro)
 
+let motionQuery: MediaQueryList | undefined
+function syncMotionPreference(): void {
+  reducedMotion.value = motionQuery!.matches
+  if (reducedMotion.value)
+    finishHeroIntro()
+}
 onMounted(() => {
-  heroAutoplay.value = !matchMedia('(prefers-reduced-motion: reduce)').matches
+  motionQuery = matchMedia('(prefers-reduced-motion: reduce)')
+  syncMotionPreference()
+  motionQuery.addEventListener('change', syncMotionPreference)
+  heroAutoplay.value = !reducedMotion.value
   // A phone can already be tilting on first paint. An early tap also copies this
   // photo's settings into the viewer, so its strength must be ready from the start.
   if (usesTouchInput())
@@ -267,7 +276,10 @@ onMounted(() => {
       heroDepth.value[index] = 'plain'
   })
 })
-onBeforeUnmount(() => cancelAnimationFrame(heroFrame))
+onBeforeUnmount(() => {
+  cancelAnimationFrame(heroFrame)
+  motionQuery?.removeEventListener('change', syncMotionPreference)
+})
 
 const cdn = code('cdn')
 
@@ -367,7 +379,7 @@ const multiplierCode = code('multiplier')
         <Carousel
           loop
           aria-label="Featured photos"
-          :playing="heroReady && heroAutoplay"
+          :playing="heroReady && heroAutoplay && !reducedMotion"
           :interval="7000"
           @update:playing="heroAutoplay = $event"
           @update:page="heroIndex = $event - 1"
@@ -382,7 +394,7 @@ const multiplierCode = code('multiplier')
             <div class="hero-frame relative overflow-hidden" :class="heroReady ? '' : 'loading'" :aria-busy="!heroReady">
               <CarouselViewport class="hero-viewport h-full">
                 <CarouselContent class="h-full">
-                  <CarouselItem v-for="(image, index) in heroImages" :key="image.src" v-slot="{ state }" class="min-w-0 basis-full overflow-clip">
+                  <CarouselItem v-for="(image, index) in heroImages" :key="image.src" v-slot="{ state }" class="basis-full min-w-0 overflow-clip">
                     <img-auto-parallax
                       v-bind="heroProps(index)"
                       :src="image.src"

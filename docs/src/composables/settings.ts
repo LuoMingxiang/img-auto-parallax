@@ -1,6 +1,6 @@
 import type { DepthModelPreset, ParallaxFocusBlurOn, ParallaxIdle, ParallaxRendererOption, ParallaxTrigger, ParallaxZoom } from 'img-auto-parallax'
 import { DEFAULT_MODEL, DEFAULTS, MODEL_PRESETS } from 'img-auto-parallax'
-import { computed, reactive } from 'vue'
+import { computed, reactive, ref } from 'vue'
 
 export interface Settings {
   renderer: ParallaxRendererOption
@@ -69,19 +69,35 @@ const PLAYGROUND_DEFAULTS: Readonly<Settings> = {
 
 /** The playground's settings, bound to its own <img-auto-parallax> only. */
 export const settings = reactive<Settings>({ ...PLAYGROUND_DEFAULTS })
+export const reducedMotion = ref(false)
+const idleChosen = ref(false)
+
+// The demo follows the preference until the reader explicitly chooses an idle effect.
+export const idleSelection = computed<ParallaxIdle>({
+  get: () => !idleChosen.value && reducedMotion.value
+    ? 'none'
+    : settings.idle,
+  set(value) {
+    idleChosen.value = true
+    settings.idle = value
+  },
+})
 
 export function usesTouchInput(): boolean {
   return window.matchMedia('(hover: none) and (pointer: coarse)').matches
 }
 
 export function resetSettings(): void {
+  idleChosen.value = false
   Object.assign(settings, PLAYGROUND_DEFAULTS)
 }
 
 /** Every other image on the page: the demo look. Spread and override per instance. */
 // Kebab-case attribute names, so the prerendered page carries them before it hydrates.
 export const pageProps = {
-  'idle': DEMO.idle,
+  get 'idle'(): ParallaxIdle {
+    return reducedMotion.value ? 'none' : DEMO.idle
+  },
   'smoothing': DEMO.smoothing,
   'focus-blur': DEMO.focusBlur,
   'focus-blur-on': DEMO.focusBlurOn,
@@ -110,7 +126,7 @@ export const parallaxProps = computed(() => ({
   resolution: settings.resolution,
   trigger: settings.trigger,
   triggerTarget: settings.triggerTarget,
-  idle: settings.idle,
+  idle: idleSelection.value,
   // A string rather than an object, so the prerendered attribute is meaningful too.
   multiplier: `${settings.multiplierX} ${settings.multiplierY}`,
   disabled: settings.disabled,
@@ -142,7 +158,7 @@ export const changedAttributes = computed(() => {
   add('resolution', settings.resolution, LIBRARY_DEFAULTS.resolution)
   add('trigger', settings.trigger, LIBRARY_DEFAULTS.trigger)
   add('trigger-target', settings.triggerTarget, LIBRARY_DEFAULTS.triggerTarget)
-  add('idle', settings.idle, LIBRARY_DEFAULTS.idle)
+  add('idle', idleSelection.value, LIBRARY_DEFAULTS.idle)
   add('view', settings.depthView ? 'depth' : 'image', 'image')
   add('multiplier', settings.multiplierX === settings.multiplierY
     ? String(settings.multiplierX)
